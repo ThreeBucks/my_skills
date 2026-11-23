@@ -122,4 +122,4 @@ PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -v
 git diff --check
 ```
 
-安装测试只在临时目录执行。`tests/workflow_cases.py` 提供十八个行为回归场景；结构断言、行为模拟和实际工具执行是不同验证层级，不互相冒充。
+安装测试只在临时目录执行。`tests/workflow_cases.py` 提供二十六个行为回归场景，包含设计澄清的依赖顺序、事实与反证、部分回答、停止条件和授权边界；结构断言、行为模拟和实际工具执行是不同验证层级，不互相冒充。

@@ -14,10 +14,13 @@
 | OK Skills | https://github.com/mxyhi/ok-skills ，记录的引入版本 `f920ce42847260a7de093be2d91f40692566d5d6` | 吸收诊断和架构评估方法；不分发 Pi extension、持久化计划 hooks 或默认 HTML/CDN 流程；见 `legacy/ok-skills/SOURCE.md` 及各 LICENSE 文件 |
 | Karpathy Guidelines | 个人副本注明 https://x.com/karpathy/status/2015883857489522876 ，frontmatter 声明 MIT | 将显式假设、最小修改、可验证目标合并到底座；原文保留在 `legacy/karpathy-guidelines/SKILL.retired.md` |
 | Doc Coauthoring | https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring 的个人定制副本；未记录独立上游 SHA | 保留直接成稿/迭代协作及读者测试的思路，正式中文入口重新整理；不推定其他子项目许可证自动适用 |
+| Matt Pocock Skills / grilling | [固定版本源码](https://github.com/mattpocock/skills/blob/7739eaed7f8f3915437a8def198a6d0d7206dbc7/skills/productivity/grilling/SKILL.md)，提交 `7739eaed7f8f3915437a8def198a6d0d7206dbc7`；已核对该提交的 MIT LICENSE | 将依赖式追问、推荐答案、事实与决策分离的方法融入 design-workflow；不分发 grill-me/grilling 入口、不引入 Skill 工具依赖、强制子代理、穷尽盘问或 yes 默认接受；原声明随设计技能保存为 LICENSE.mattpocock.txt |
 | 个人底座与源码调研 | 本仓库 `dev-baseline`、`systems-code-research-doc` | 保留证据与协作方法，移除具名领域路由 |
 | Agent Skill Creator | https://github.com/FrancyJGLisboa/agent-skill-creator ，记录的引入版本 `299b62ecacf129a645d52cbfe86279fd6fa18dc8` | 完整退役，不分发其跨平台安装脚本或领域模板；历史来源与许可证保留 |
 
-归档保留原版权声明，不以本文件替代原许可证。涉及 Superpowers 方法的正式技能随包携带 `LICENSE.superpowers.txt`；设计与诊断技能另带 `LICENSE.ok-skills.txt`。这些文件保留对应来源的原声明，不代表其他独立内容自动使用相同许可证。公开分发前应核对所复制内容的适用许可证；不能将所有目录一概宣称为同一许可证。
+归档保留原版权声明，不以本文件替代原许可证。涉及 Superpowers 方法的正式技能随包携带 `LICENSE.superpowers.txt`；设计与诊断技能另带 `LICENSE.ok-skills.txt`，设计技能还带 `LICENSE.mattpocock.txt`。这些文件保留对应来源的原声明，不代表其他独立内容自动使用相同许可证。公开分发前应核对所复制内容的适用许可证；不能将所有目录一概宣称为同一许可证。
+
+设计澄清的本地取舍：保留八个入口，将依赖式追问纳入现有责任边界；主要选项代价、关键假设的反证检查、部分回答保留、阻塞／非阻塞未知和用户停止要求是本地补充，不宣称上游提供了这些保证。简单任务不增加访谈，已有授权不重开，也不以“所有问题聊完”代替事实核验。
 
 ## 24 个旧入口的去向
 
